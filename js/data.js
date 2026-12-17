@@ -17,6 +17,18 @@ window.SITE = {
       code: 'https://github.com/un18716197159/vitrina'
     },
     {
+      id: 'taiski',
+      name: 'TAISKI.DES',
+      type: 'Art gallery for a creative channel',
+      img: 'assets/img/taiski.jpg',
+      alt: 'TAISKI.DES home page: a white engraved ouroboros turning on black above a thin serif title and a go to archive button',
+      text: 'A dark, mysterious gallery for an artist from Telegram. A turning ouroboros opens the site, then an archive of 35 works in black and white that turn to colour when you look closer.',
+      points: ['Looping ouroboros film, cut to repeat without a seam', 'Irregular archive wall and an index with hover previews', 'Every work links back to its post in the channel', 'Fashion-house mood: monochrome, thin serif, silence'],
+      stack: ['React', 'Vite', 'CSS', 'GitHub Actions'],
+      live: 'https://un18716197159.github.io/-/',
+      code: 'https://github.com/un18716197159/-'
+    },
+    {
       id: 'tracker',
       name: 'Deadlock Tracker',
       type: 'Full-stack web app',
