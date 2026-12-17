@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazar Naumov web studio</title>
+<meta name="claude:search" content="A light, clean portfolio and sales site for a young freelance web developer. Visitors see real screenshots of shipped products, including a no-code shop website builder, and three clickable business templates (an online store, a café order-ahead site and a barbershop booking site), compare three service packages with starting prices, read the four-step process and FAQ, and fill in a project brief form. White page with black type and one vermilion accent, like a small web studio or freelancer landing page.">
+<meta name="description" content="I design and build websites and web apps: landing pages, business sites and full-stack apps. See my work and start a project.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Nazar Naumov, home">NN<i>.</i></a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#ready">Templates</a>
+    <a href="#services">Services</a>
+    <a class="opt" href="#process">Process</a>
+    <a class="opt" href="#faq">FAQ</a>
+  </nav>
+  <a class="btn sm" href="#contact">Start a project</a>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="avail"><span class="dot"></span>Taking new projects for January</p>
+      <h1>Websites and web apps people actually use.</h1>
+      <p class="sub">I'm Nazar, a developer from Norway. I design and build fast, modern sites, from a one-page landing to a full app with accounts and a database.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Start a project</a>
+        <a class="btn line" href="#work">See my work</a>
+      </div>
+      <ul class="proof">
+        <li><b>7</b> projects</li>
+        <li><b>12</b> languages in one app</li>
+        <li><b>1 day</b> reply time</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="slab"></div>
+      <figure class="laptop"><div class="bar"><i></i><i></i><i></i><span>deadlocktracker.vercel.app</span></div><img src="assets/img/tracker-tiers.jpg" alt=""></figure>
+      <figure class="phone"><img src="assets/img/tracker-mobile.jpg" alt=""></figure>
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <div class="wrap">
+      <div class="head">
+        <h2>Selected work</h2>
+        <p>Products I designed and built from scratch. Open them and click around.</p>
+      </div>
+      <div id="projects"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="ready">
+    <div class="wrap">
+      <div class="head">
+        <h2>Ready for your business</h2>
+        <p>Working templates I can turn into your site in days: your name, products, colours and domain. Click through them like a real customer.</p>
+      </div>
+      <div class="tpl" id="templates"></div>
+    </div>
+  </section>
+
+  <section class="band tint" id="services">
+    <div class="wrap">
+      <div class="head">
+        <h2>What I can build for you</h2>
+        <p>Clear packages with a starting price. Every project gets a fixed quote before work begins.</p>
+      </div>
+      <div class="plans" id="plans"></div>
+    </div>
+  </section>
+
+  <section class="band" id="process">
+    <div class="wrap">
+      <div class="head"><h2>How we work together</h2></div>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <section class="band tint" id="faq">
+    <div class="wrap faq-wrap">
+      <h2>Questions</h2>
+      <div id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Tell me about your project</h2>
+        <p>Fill in the brief and I'll get back to you with questions and a price, usually within a day.</p>
+        <p class="direct">Or write directly:<br><a id="mail-link" href="#"></a></p>
+        <p class="direct"><a id="gh-link" href="#">GitHub</a></p>
+      </div>
+      <form id="brief" novalidate>
+        <div class="row2">
+          <label>Your name<input id="f-name" name="name" autocomplete="name" required></label>
+          <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="row2">
+          <label>What do you need?
+            <select id="f-type" name="type">
+              <option>Landing page</option>
+              <option>Business website</option>
+              <option>Online store</option>
+              <option>Booking or ordering site</option>
+              <option>Web app</option>
+              <option>Fix or redesign a site</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Budget
+            <select id="f-budget" name="budget">
+              <option>Under 5 000 kr</option>
+              <option>5 000 – 10 000 kr</option>
+              <option>10 000 – 20 000 kr</option>
+              <option>20 000 kr +</option>
+              <option>Let's discuss</option>
+            </select>
+          </label>
+        </div>
+        <label>About the project<textarea id="f-msg" name="msg" rows="5" placeholder="What is it for, who will use it, any sites you like?" required></textarea></label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn" type="submit">Send brief</button>
+        <div class="done" id="done" hidden>
+          <p><b>Your brief is ready.</b> Your email app should open with it. If it didn't, copy the text and send it to <span id="mail-text"></span>.</p>
+          <textarea id="out" rows="7" readonly aria-label="Brief text"></textarea>
+          <button class="btn line" type="button" id="copy">Copy text</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Nazar Naumov</span>
+  <span>Built by hand: HTML, CSS and JavaScript</span>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
